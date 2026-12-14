@@ -1,0 +1,4 @@
+uagents==0.25.5
+python-dotenv
+# Optional, only for AI card text when USE_OPENAI_CARD=1:
+openai
